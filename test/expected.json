@@ -1,0 +1,67 @@
+{
+ "chorus12-tone.json": {
+  "samples": 192000,
+  "rms": 0.05050433225,
+  "peak": 0.2747417452
+ },
+ "chorus2-pwm.json": {
+  "samples": 192000,
+  "rms": 0.07942561676,
+  "peak": 0.4392984462
+ },
+ "fx.json": {
+  "samples": 192000,
+  "rms": 0.07996405489,
+  "peak": 0.3555289965
+ },
+ "hold.json": {
+  "samples": 192000,
+  "rms": 0.0302321282,
+  "peak": 0.1780149725
+ },
+ "lfo-delay-vib.json": {
+  "samples": 192000,
+  "rms": 0.07081925295,
+  "peak": 0.1788411873
+ },
+ "poly-chord.json": {
+  "samples": 192000,
+  "rms": 0.07770599927,
+  "peak": 0.4441065836
+ },
+ "poly2-tails.json": {
+  "samples": 192000,
+  "rms": 0.02462172413,
+  "peak": 0.1226938938
+ },
+ "selfosc-cond.json": {
+  "samples": 192000,
+  "rms": 0.08422766923,
+  "peak": 0.3482384285
+ },
+ "solo-lowest.json": {
+  "samples": 192000,
+  "rms": 0.0119439737,
+  "peak": 0.1196338767
+ },
+ "sr44.json": {
+  "samples": 176400,
+  "rms": 0.042428394,
+  "peak": 0.3001007967
+ },
+ "sr96.json": {
+  "samples": 384000,
+  "rms": 0.01417811904,
+  "peak": 0.06720560143
+ },
+ "unison.json": {
+  "samples": 192000,
+  "rms": 0.03909508826,
+  "peak": 0.3861209241
+ },
+ "wheel-bend.json": {
+  "samples": 192000,
+  "rms": 0.02205150221,
+  "peak": 0.105132184
+ }
+}
